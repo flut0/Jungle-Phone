@@ -1,0 +1,31 @@
+:root {
+    --vert: #2d6a4f;
+    --vert-clair: #40916c;
+    --jaune: #f4a261;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    background-color: var(--vert) !important;
+}
+
+.btn-primary {
+    background-color: var(--vert) !important;
+    border-color: var(--vert) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--vert-clair) !important;
+}
+
+.table-success {
+    background-color: var(--vert-clair) !important;
+}
+
+.card-header {
+    background-color: var(--vert) !important;
+    color: white !important;
+}
